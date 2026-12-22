@@ -88,8 +88,10 @@ npm run sync:exams # Verify live HSK 2027 calendar sources
 
 ## Free Deployment (Vercel Hobby — $0/month)
 
-1. Import `mariosantos-05/hsk-mentor-ai` on [vercel.com/new](https://vercel.com/new).
-2. *(Optional)* Add `GEMINI_API_KEY` under **Environment Variables** for live Gemini-generated exam sentences.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fmariosantos-05%2Fhsk-mentor-ai)
+
+1. Click **Deploy with Vercel** above (or import `mariosantos-05/hsk-mentor-ai` at [vercel.com/new](https://vercel.com/new)).
+2. *(Optional)* Add a free Google AI Studio `GEMINI_API_KEY` under **Environment Variables** for live Gemini-generated exam sentences (works at `$0` even without it).
 3. Click **Deploy** — Next.js App Router API routes and SSR work out of the box on Vercel's free Hobby tier.
 
 ---
