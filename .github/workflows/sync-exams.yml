@@ -1,0 +1,37 @@
+name: Weekly Brazil HSK Exam Calendar Sync
+
+on:
+  schedule:
+    # Every Monday at 09:00 UTC (06:00 BRT)
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-exams:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Verify live HSK 2027 exam sources
+        run: npm run sync:exams
+
+      - name: Commit updated verification timestamp if changed
+        run: |
+          if git diff --quiet src/data/brazil-exams.json; then
+            echo "No calendar changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/brazil-exams.json
+          git commit -m "chore(exams): weekly verification of 2027 HSK 3.0 Brazil exam calendar"
+          git push

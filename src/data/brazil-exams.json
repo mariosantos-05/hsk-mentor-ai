@@ -1,0 +1,341 @@
+{
+  "calendarYear": 2027,
+  "standard": "HSK 3.0 (effective globally Dec 13, 2026)",
+  "lastVerifiedAt": "2026-12-22T17:11:43.980Z",
+  "primarySource": "https://www.chinesetest.cn/exam-plan",
+  "secondarySources": [
+    "https://hsktest.io/pt/hsk-test-dates",
+    "https://www.saymei.app/guides/hsk-exam-dates-registration-and-fees-2027"
+  ],
+  "notes": [
+    "All 2027 sittings follow the HSK 3.0 syllabus. HSK 3–6 include mandatory same-day speaking (HSKK).",
+    "CTI deadlines follow Beijing Time (UTC+8); Brazilian Confucius Institutes may close local seats earlier.",
+    "Always confirm local fee and seat availability with your chosen Brazilian test center before paying on chinesetest.cn."
+  ],
+  "dates": [
+    {
+      "id": "hsk-2027-01-09",
+      "examDate": "2027-01-09",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2026-12-13",
+      "ibtDeadline": "2026-12-30",
+      "ibtResultsDate": "2027-01-25",
+      "paperResultsDate": "2027-02-19",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-03-14",
+      "examDate": "2027-03-14",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-02-15",
+      "ibtDeadline": "2027-03-04",
+      "ibtResultsDate": "2027-03-29",
+      "paperResultsDate": "2027-04-16",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-04-10",
+      "examDate": "2027-04-10",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-03-14",
+      "ibtDeadline": "2027-03-31",
+      "ibtResultsDate": "2027-04-26",
+      "paperResultsDate": "2027-05-17",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-05-16",
+      "examDate": "2027-05-16",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-04-19",
+      "ibtDeadline": "2027-05-06",
+      "ibtResultsDate": "2027-05-31",
+      "paperResultsDate": "2027-06-16",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-05-23-adv",
+      "examDate": "2027-05-23",
+      "levels": "HSK 7–9 (Advanced)",
+      "paperDeadline": null,
+      "ibtDeadline": "2027-05-09",
+      "ibtResultsDate": "2027-06-23",
+      "paperResultsDate": null,
+      "formats": [
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-06-26",
+      "examDate": "2027-06-26",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-05-30",
+      "ibtDeadline": "2027-06-16",
+      "ibtResultsDate": "2027-07-12",
+      "paperResultsDate": "2027-07-26",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-07-18",
+      "examDate": "2027-07-18",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-06-21",
+      "ibtDeadline": "2027-07-08",
+      "ibtResultsDate": "2027-08-02",
+      "paperResultsDate": "2027-08-18",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-08-21",
+      "examDate": "2027-08-21",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-07-25",
+      "ibtDeadline": "2027-08-11",
+      "ibtResultsDate": "2027-09-06",
+      "paperResultsDate": "2027-09-21",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-09-12",
+      "examDate": "2027-09-12",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-08-16",
+      "ibtDeadline": "2027-09-02",
+      "ibtResultsDate": "2027-09-28",
+      "paperResultsDate": "2027-10-19",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-10-16",
+      "examDate": "2027-10-16",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-09-19",
+      "ibtDeadline": "2027-10-06",
+      "ibtResultsDate": "2027-11-01",
+      "paperResultsDate": "2027-11-16",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-11-07",
+      "examDate": "2027-11-07",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-10-11",
+      "ibtDeadline": "2027-10-28",
+      "ibtResultsDate": "2027-11-22",
+      "paperResultsDate": "2027-12-07",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-11-20-adv",
+      "examDate": "2027-11-20",
+      "levels": "HSK 7–9 (Advanced)",
+      "paperDeadline": null,
+      "ibtDeadline": "2027-11-06",
+      "ibtResultsDate": "2027-12-20",
+      "paperResultsDate": null,
+      "formats": [
+        "Computer (iBT)"
+      ]
+    },
+    {
+      "id": "hsk-2027-12-11",
+      "examDate": "2027-12-11",
+      "levels": "HSK 1–6 + Speaking",
+      "paperDeadline": "2027-11-14",
+      "ibtDeadline": "2027-12-01",
+      "ibtResultsDate": "2027-12-27",
+      "paperResultsDate": "2028-01-14",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ]
+    }
+  ],
+  "brazilCenters": [
+    {
+      "id": "br-unb",
+      "name": "Instituto Confúcio na Universidade de Brasília (UnB)",
+      "city": "Brasília",
+      "state": "DF",
+      "region": "Centro-Oeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    },
+    {
+      "id": "br-faap",
+      "name": "Instituto Confúcio para Negócios FAAP",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "formats": [
+        "Paper",
+        "Computer (iBT)"
+      ],
+      "website": "https://www.faap.br/instituto-confucio/"
+    },
+    {
+      "id": "br-unesp",
+      "name": "Instituto Confúcio na UNESP",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.institutoconfucio.unesp.br/"
+    },
+    {
+      "id": "br-unicamp",
+      "name": "Instituto Confúcio na Unicamp",
+      "city": "Campinas",
+      "state": "SP",
+      "region": "Sudeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.institutoconfucio.unicamp.br/"
+    },
+    {
+      "id": "br-pucrio",
+      "name": "Instituto Confúcio na PUC-Rio",
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "region": "Sudeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.institutoconfucio.puc-rio.br/"
+    },
+    {
+      "id": "br-uff",
+      "name": "Instituto Confúcio na UFF",
+      "city": "Niterói",
+      "state": "RJ",
+      "region": "Sudeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    },
+    {
+      "id": "br-ufmg",
+      "name": "Instituto Confúcio na UFMG",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "region": "Sudeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.ufmg.br/institutoconfucio/"
+    },
+    {
+      "id": "br-ufrgs",
+      "name": "Instituto Confúcio na UFRGS",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "region": "Sul",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.ufrgs.br/institutoconfucio/"
+    },
+    {
+      "id": "br-ufba",
+      "name": "Instituto Confúcio na UFBA",
+      "city": "Salvador",
+      "state": "BA",
+      "region": "Nordeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    },
+    {
+      "id": "br-ufc",
+      "name": "Instituto Confúcio na UFC",
+      "city": "Fortaleza",
+      "state": "CE",
+      "region": "Nordeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    },
+    {
+      "id": "br-upe",
+      "name": "Instituto Confúcio na UPE",
+      "city": "Recife",
+      "state": "PE",
+      "region": "Nordeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    },
+    {
+      "id": "br-ufg",
+      "name": "Instituto Confúcio de Medicina Chinesa na UFG",
+      "city": "Goiânia",
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://institutoconfucio.ufg.br/"
+    },
+    {
+      "id": "br-uepa",
+      "name": "Instituto Confúcio na UEPA",
+      "city": "Belém",
+      "state": "PA",
+      "region": "Norte",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    },
+    {
+      "id": "br-chinbra",
+      "name": "Chinbra — Centro de Língua e Cultura Chinesa",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "formats": [
+        "Paper"
+      ],
+      "website": "https://www.chinesetest.cn/index.do"
+    }
+  ]
+}
