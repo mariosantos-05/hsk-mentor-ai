@@ -1,8 +1,11 @@
 # HSK Mentor AI — HSK 3.0 Study Studio, AI Exam Coach & Brazil Test Radar
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-hsk--mentor--ai.vercel.app-1B6E53?style=flat&logo=vercel&logoColor=white)](https://hsk-mentor-ai.vercel.app/)
 [![CI](https://github.com/mariosantos-05/hsk-mentor-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/mariosantos-05/hsk-mentor-ai/actions/workflows/ci.yml)
 [![Weekly Exam Sync](https://github.com/mariosantos-05/hsk-mentor-ai/actions/workflows/sync-exams.yml/badge.svg)](https://github.com/mariosantos-05/hsk-mentor-ai/actions/workflows/sync-exams.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B83227.svg)](./LICENSE)
+
+**Live App:** [https://hsk-mentor-ai.vercel.app](https://hsk-mentor-ai.vercel.app/)
 
 A **zero-cost ($0/month) full-stack Next.js + TypeScript + AI** Mandarin learning platform built around the **HSK 3.0 standard** (effective globally December 13, 2026), featuring all **11,470 HSK 3.0 & 2.0 vocabulary entries**, deterministic daily word rotations, a **Zod-validated AI Exam Teacher agent**, and a live **Brazil HSK Exam Date Radar** covering all 14 Brazilian Confucius Institutes.
 
